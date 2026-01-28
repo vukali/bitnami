@@ -1,0 +1,12 @@
+dependencies:
+- name: redis
+  repository: file://../redis
+  version: 23.0.5
+- name: postgresql
+  repository: file://../postgresql
+  version: 17.0.1
+- name: common
+  repository: file://../common
+  version: 2.31.7
+digest: sha256:e95ea381b16c8b0fff8136d7cb48da048b5bcc7bb1270705f91c8565b8eecfb8
+generated: "2026-01-27T18:05:15.721038+07:00"
